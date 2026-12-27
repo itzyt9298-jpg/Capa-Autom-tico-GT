@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Capa Automático</string>
+    <string name="engine_name">XTS AUTO ENGINE</string>
+    <string name="engine_version">V3.0</string>
+    <string name="developer_name">XTS FxTatico</string>
+    <string name="slogan">DOMINA TU EXPERIENCIA DIGITAL</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Inicio</string>
+    <string name="nav_gaming">Juegos</string>
+    <string name="nav_tools">Herramientas</string>
+    <string name="nav_shell">Shell</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="nav_back">Volver</string>
+
+    <!-- Shizuku Status -->
+    <string name="shizuku_title">Servicio Shizuku</string>
+    <string name="shizuku_active">ACTIVE</string>
+    <string name="shizuku_inactive">INACTIVE</string>
+    <string name="shizuku_permission_required">PERMISSION REQUIRED</string>
+    <string name="shizuku_not_installed">NOT INSTALLED</string>
+    <string name="shizuku_connection_error">CONNECTION ERROR</string>
+    <string name="shizuku_request_permission">Solicitar Permiso</string>
+    <string name="shizuku_reconnect">Reconectar</string>
+    <string name="shizuku_open_app">Abrir Shizuku</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_modules_title">Módulos de Control</string>
+    <string name="dashboard_active_modules">Módulos Activos</string>
+    <string name="dashboard_profile">Perfil de Rendimiento</string>
+    <string name="dashboard_ram">Uso de RAM</string>
+    <string name="dashboard_storage">Almacenamiento Libre</string>
+    <string name="dashboard_battery">Batería</string>
+    <string name="dashboard_cpu">CPU</string>
+    <string name="dashboard_display">Pantalla</string>
+    <string name="dashboard_android_ver">Android</string>
+    <string name="dashboard_refresh">Actualizar Telemetría</string>
+
+    <!-- Module Tiles -->
+    <string name="mod_gaming_mode">MODO JUEGO</string>
+    <string name="mod_gaming_sub">Perfiles y monitor de sesión</string>
+    <string name="mod_performance_mode">RENDIMIENTO</string>
+    <string name="mod_performance_sub">Energía y animaciones</string>
+    <string name="mod_developer_mode">DESARROLLADOR</string>
+    <string name="mod_developer_sub">ADB y diagnósticos</string>
+    <string name="mod_touch_control">CONTROL TÁCTIL</string>
+    <string name="mod_touch_sub">Prueba táctil y deslize</string>
+    <string name="mod_display_control">CONTROL PANTALLA</string>
+    <string name="mod_display_sub">Resolución y motor DPI</string>
+    <string name="mod_junk_cleaner">LIMPIADOR SEGURO</string>
+    <string name="mod_junk_sub">Gestor de almacenamiento</string>
+    <string name="mod_device_info">INFO DISPOSITIVO</string>
+    <string name="mod_device_sub">Hardware y sistema</string>
+    <string name="mod_shell_engine">XTS SHELL ENGINE</string>
+    <string name="mod_shell_sub">Consola Shizuku</string>
+    <string name="mod_automation">AUTOMATIZACIÓN</string>
+    <string name="mod_automation_sub">Perfiles manuales XTS</string>
+    <string name="mod_about_dev">DESARROLLADOR</string>
+    <string name="mod_about_sub">XTS FxTatico y soporte</string>
+    <string name="mod_settings">AJUSTES</string>
+    <string name="mod_settings_sub">Tema, RGB e idioma</string>
+
+    <!-- Performance Profiles -->
+    <string name="profile_balanced">MODO EQUILIBRADO</string>
+    <string name="profile_balanced_desc">Operación normal cuidando la batería.</string>
+    <string name="profile_performance">MODO RENDIMIENTO</string>
+    <string name="profile_performance_desc">Animaciones reducidas y diagnóstico activo.</string>
+    <string name="profile_battery">AHORRO DE BATERÍA</string>
+    <string name="profile_battery_desc">Monitoreo conservador de recursos.</string>
+    <string name="profile_custom">PERSONALIZADO</string>
+    <string name="perf_disclaimer">Nota: No se aplica overclock de CPU/GPU sin soporte del kernel/OEM. Los procesos esenciales del sistema nunca se cierran.</string>
+
+    <!-- Touch Control -->
+    <string name="touch_title">Control Táctil y Entrada</string>
+    <string name="touch_canvas_hint">Toca o desliza con varios dedos en esta área</string>
+    <string name="touch_reset">Reiniciar Prueba</string>
+    <string name="touch_latency_title">Prueba de Respuesta Táctil</string>
+    <string name="touch_latency_hint">Toca el objetivo rojo cuando se active</string>
+    <string name="touch_swipe_title">Diagnóstico de Deslizamiento</string>
+    <string name="touch_pointer_speed">Velocidad del Puntero</string>
+    <string name="touch_x_axis">Perfil Sensibilidad Eje X</string>
+    <string name="touch_y_axis">Perfil Sensibilidad Eje Y</string>
+    <string name="touch_devices">Dispositivos de Entrada</string>
+    <string name="touch_capability_title">Transparencia de Ajustes</string>
+    <string name="touch_scope_android">Compatible con Android: velocidad de puntero vía Ajustes/Shizuku (-7 a +7).</string>
+    <string name="touch_scope_app">Específico de la App: perfiles X/Y guardados localmente.</string>
+    <string name="touch_scope_oem">Hardware OEM: la frecuencia táctil no cambia sin soporte del fabricante.</string>
+
+    <!-- Display Control -->
+    <string name="display_title">Motor de Pantalla y Resolución</string>
+    <string name="display_backup_saved">Configuración original respaldada</string>
+    <string name="display_restore">Restaurar Original</string>
+    <string name="display_apply">Aplicar Configuración</string>
+    <string name="display_confirm_title">Confirmar Cambio de Pantalla</string>
+    <string name="display_confirm_msg">Cambiar resolución o DPI ajusta la escala del sistema vía Shizuku. Usa Restaurar Original o el comando ADB si es necesario.</string>
+    <string name="display_recovery_cmd">Recuperación ADB: adb shell wm size reset &amp;&amp; adb shell wm density reset</string>
+    <string name="display_custom_dpi">DPI Personalizado (240 - 640)</string>
+
+    <!-- Cleaner -->
+    <string name="cleaner_title">Limpiador y Almacenamiento</string>
+    <string name="cleaner_scan">Analizar Archivos Seguros</string>
+    <string name="cleaner_pick_folder">Analizar Carpeta (SAF)</string>
+    <string name="cleaner_clean_selected">Limpiar Seleccionados</string>
+    <string name="cleaner_history">Historial de Limpieza</string>
+    <string name="cleaner_confirm_title">Confirmar Eliminación</string>
+    <string name="cleaner_safe_note">Fotos, documentos, descargas y datos personales nunca se borran automáticamente.</string>
+
+    <!-- Shell Engine -->
+    <string name="shell_title">XTS ADB Shell Engine</string>
+    <string name="shell_run">Ejecutar Script</string>
+    <string name="shell_stop">Detener</string>
+    <string name="shell_save">Guardar Script</string>
+    <string name="shell_new">Nuevo Script</string>
+    <string name="shell_import">Importar</string>
+    <string name="shell_export">Exportar</string>
+    <string name="shell_logs">Consola de Ejecución</string>
+    <string name="shell_history">Historial</string>
+    <string name="shell_blocked">Bloqueado por seguridad: comando destructivo detectado.</string>
+
+    <!-- Common -->
+    <string name="cancel">Cancelar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="apply">Aplicar</string>
+    <string name="close">Cerrar</string>
+    <string name="copy">Copiar</string>
+    <string name="copied">Copiado al portapapeles</string>
+    <string name="delete">Eliminar</string>
+    <string name="save">Guardar</string>
+    <string name="restore">Restaurar</string>
+    <string name="active">Activo</string>
+    <string name="inactive">Inactivo</string>
+    <string name="loading">Iniciando XTS Auto Engine…</string>
+
+    <!-- About Developer -->
+    <string name="about_title">Acerca del Desarrollador</string>
+    <string name="about_description">Capa Automático es una suite de personalización, automatización y diagnóstico para Android desarrollada por XTS FxTatico. Nuestra misión es brindar herramientas útiles, transparentes y responsables.</string>
+    <string name="about_whatsapp_btn">CONTACTAR EN WHATSAPP</string>
+    <string name="about_youtube_btn">CANAL OFICIAL DE YOUTUBE</string>
+    <string name="about_copy_phone">Copiar Teléfono</string>
+    <string name="about_privacy_policy">Política de Privacidad</string>
+    <string name="about_licenses">Licencias Open Source</string>
+    <string name="about_credits">Créditos</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Configuración</string>
+    <string name="settings_theme">Estilo de Tema</string>
+    <string name="settings_rgb">Efectos RGB</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_notifications">Notificaciones</string>
+    <string name="settings_default_profile">Perfil Predeterminado</string>
+    <string name="settings_backup">Exportar Respaldo</string>
+    <string name="settings_restore_backup">Importar Respaldo</string>
+    <string name="settings_reset">Restablecer Ajustes</string>
+    <string name="settings_privacy_note">Arquitectura local: sin rastreo, sin envío de datos y sin cambios ocultos en segundo plano.</string>
+
+    <!-- Automation -->
+    <string name="automation_title">XTS Auto Engine</string>
+    <string name="automation_desc">Solo perfiles de automatización manual. Sin modificaciones ocultas en segundo plano.</string>
+    <string name="automation_activate">Activar</string>
+    <string name="automation_deactivate">Desactivar</string>
+    <string name="automation_new">Crear Perfil</string>
+
+    <!-- Gaming -->
+    <string name="gaming_title">Modo Juego</string>
+    <string name="gaming_start_session">Iniciar Monitor</string>
+    <string name="gaming_stop_session">Detener y Restaurar</string>
+    <string name="gaming_shortcuts">Accesos a Juegos y Apps</string>
+    <string name="gaming_disclaimer">Juego limpio: sin trampas, modificación de memoria, aimbots ni evasión anti-cheat.</string>
+
+    <!-- Device Info -->
+    <string name="device_info_title">Centro de Información</string>
+</resources>

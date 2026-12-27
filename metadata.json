@@ -1,0 +1,6 @@
+{
+  "name": "Capa Automático",
+  "description": "Android customization, diagnostics, automation, and performance management toolkit powered by XTS AUTO ENGINE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

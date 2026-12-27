@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="xts_black">#FF070709</color>
+    <color name="xts_surface">#FF111318</color>
+    <color name="xts_crimson">#FFE5092B</color>
+    <color name="xts_white">#FFF5F7FA</color>
+</resources>
